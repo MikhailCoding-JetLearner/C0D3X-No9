@@ -1,0 +1,4 @@
+What is the capital of Australia?,Sydney,Melbroune,Cannaberra,Brisbane,3
+What is the capital of Malaysia?,Kuala Lumpur,Penang,Ipoh,kuching,1
+What is x in the equation: ((x/2)*10-120)^2 = 0?,12,24,36,48,2
+
